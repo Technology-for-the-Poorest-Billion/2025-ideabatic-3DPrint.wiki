@@ -7,7 +7,12 @@ Drones offer fast delivery, alleviating the constraint on the cool life of the c
 Using a python notebook, a basic simulation using part IB heat transfer content has been implemented with some simplifications. 
 The key assumptions are:
 - neglecting thermal resistance of the 3D printed walls
-- HUSSAIN DESCRIBE THE MODEL FOR THE AIR CHAMBER THERMAL RESISTANCE
+- HUSSAIN DESCRIBE THE MODEL FOR THE AIR CHAMBER THERMAL RESISTANCE: The air chamber which was initially modelled as a conductive heat transfer meant that a huge amount of heat was transfered over this. Intitial trials using Kitty's model's values suggested that the start of the air gap woulbe at 2.8 degress c and the end of it would be at 25.3 degrees c destroying the vaccines within. 
+Th
+
+However, this model i 
+
+
 
 The approach utilises the ohms law analogy, considering the temperature difference to be equivalent to a potential difference, and heat transfer equivalent to current. The analysis has been split into two parts; the radial heat transfer through the cylindrical surface, and linear heat transfer through the ends of the cylinder. 
 
