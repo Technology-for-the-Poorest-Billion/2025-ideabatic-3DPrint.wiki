@@ -27,8 +27,25 @@ There are limitations however, with large blades presenting problems. Increasing
 
 Most drones are powered by standard chemical batteries. There is a fine tradeoff between battery size and range, with too large or small a battery limiting range. Where possible, the payload size should be minimised, with weight being the determining factor in a drones performance. 
 
-Drone producers will perform studies to best understand the battery size to maximise performance, and this will not be a concern of this study. The same applies to the battery chemistry, with LIPO batteries generally being the go to for these drones due to their high available current outputs. 
+Drone producers will perform studies to best understand the battery size to maximise performance, and this will not be a concern of this study. The same applies to the battery chemistry, with LIPO batteries generally being the go to for these drones due to their high current outputs. 
 
+# Drone Regulation considerations
+
+As a relatively new technology, drone regulation is updated and reviewed regularly, and varies largely between countries. 
+
+For the sake of this study, there will not be an in depth exploration of a particular countries regulation. However, drone operators typically can get clearance from the government to operate more freely, and there are examples of companies who operate drones for a similar purpose (Zipline).
+
+Generally, the most common regulatory hurdles are in:
+
+1) licensing (requiring training and pilot certification)
+
+2) drone size (maximum weight, size)
+
+3) operating regions (typically limited in densely populated regions and airports)
+
+Despite this, Ideabatic has received significant support from governments in the region, with many looking to implement an improved drone delivery system. As such, I am confident that for the majority of use cases, there will be regulations that are easily met or reviewed as necessary. 
+
+An in depth exploration does not make sense at this time, due to the intricacies of every countries policies. 
 
 # ISS AEROSPACE Sensus M Overview
 ISS AEROSPACE is a British drone producer, specialising in defence applications. 
