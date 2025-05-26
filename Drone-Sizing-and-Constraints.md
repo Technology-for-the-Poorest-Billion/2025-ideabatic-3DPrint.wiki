@@ -1,9 +1,9 @@
 # Overview
 Author: Oliver Griffiths
 
-One of the key aims of this project work is to produce a product suitable for use on large drones. 
+One of the key aims of this project work is to produce a product suitable for delivery using drones. 
 
-Drones offer many advantages for this application; the routes taken for the last mile vaccine delivery are long and difficult, which drones circumvent.
+Drones offer many advantages for this application; the routes taken for the last mile vaccine delivery to these remote locations are long and difficult, which drones circumvent.
  
 Drone technology has developed rapidly in recent years, with cost falling and range increasing. Whilst the development of drones can be complex, firms developing suitable drones are ample and our focus will be on producing a 3D printed payload suitable for a selected drone platform. 
 
