@@ -3,11 +3,11 @@
 Focus will be on addressing the limitations of 3D printing and creating a design that circumvents these pitfalls, whilst maintaining the features of the current smile product. The final design will be suitable as a drone payload for drone delivery.
 
 Our product will retain many of the features that make smile standout;
-> Great cooling performance.
+> Multi-day cooling life.
 
-> Keeps vaccines safe.
+> Secure, protected vaccines.
 
-> Minimising human error. 
+> Minimising human error when applying vaccines. 
 
 # Current SMILE cool box performance:
 1) Cool life of 4 days (120 hours)
