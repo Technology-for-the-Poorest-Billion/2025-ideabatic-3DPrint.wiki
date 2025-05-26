@@ -17,7 +17,7 @@ There are a number of key factors that affect drone performance. The most import
 ## 1) Drone rotor size
 Where possible, drones should maximise the size of propellers used.
 
-A slower spinning, bigger propeller can provide the same lift as a smaller, higher speed propeller, given the mass flow rate of air is the same. There is one significant benefit to a bigger propeller - less energy is lost to the kinetic energy of the air leaving the propeller (which scales with the square of velocity), resulting in significantly more efficient flight. In the limit, the air leaving the drone would be the same speed, resulting in no energy loss to kinetic energy. 
+A slower spinning, bigger propeller can provide the same lift as a smaller, higher speed propeller, given the mass flow rate of air is the same. There is one significant benefit to a bigger propeller - less energy is lost to the kinetic energy of the air leaving the propeller (which scales with the square of velocity), resulting in significantly more efficient flight.
 
 This principle underpins the transition of commercial airliners away from turbojet engines to increasingly large, high bypass turbofan engines that move as much air as possible at speeds close to the aircraft speed. 
 
