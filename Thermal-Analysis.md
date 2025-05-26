@@ -1,6 +1,6 @@
 Authors: Oliver Griffiths (owg21), Hussain Kahn (hak36)
 
-To maximise drone range, the mass of the cool box must be minimised. A thermal analysis has been performed to estimate the impact of resizing. For these calculations, the cool box has been modelled as a cylinder. 
+To maximise drone range, the mass of the cool box must be minimised. To come to a decision regarding the dimensions of the new cool box, a thermal analysis has been performed. For these calculations, the cool box has been modelled as a cylinder. 
 
 Drones offer fast delivery, alleviating the constraint on the cool life of the cooler. A trip that took hours previously may now only take a few minutes. The current SMILE container can achieve a cool life of up to 4 days, but we believe a cool life closer to two days should be sufficient for most use cases.
 
