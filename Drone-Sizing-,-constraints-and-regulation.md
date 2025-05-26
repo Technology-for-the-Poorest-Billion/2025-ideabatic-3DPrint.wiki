@@ -3,7 +3,7 @@ Author: Oliver Griffiths
 
 One of the key aims of this project work is to produce a product suitable for delivery using drones. 
 
-Drones offer many advantages for this application; the routes taken for the last mile vaccine delivery to these remote locations are long and difficult, which drones circumvent.
+Drones offer many advantages for this application; the routes taken for the last mile vaccine delivery to these remote locations are long and difficult. Drones entirely circumvent this problem.
  
 Drone technology has developed rapidly in recent years, with cost falling and range increasing. Whilst the development of drones can be complex, firms developing suitable drones are ample and our focus will be on producing a 3D printed payload suitable for a selected drone platform. 
 
@@ -12,12 +12,12 @@ A brief overview of the key factors affecting flight time and range will be disc
 For context, Oliver Griffiths has experience as a hobbyist drone builder, and has worked in industry developing a drone platform for remote, offshore applications.
 
 # Drone Design Overview
-There are a number of key factors that affect drone performance. The most important factor that underpins a drones size and capability is the rotor area.
+There are a number of key factors that affect drone performance. The most important factor that underpins a drones size and capability is the propeller size.
  
 ## 1) Drone rotor size
 Where possible, drones should maximise the size of propellers used.
 
-A slower spinning, bigger propeller can provide the same lift as a smaller, higher speed propeller, given the mass flow rate of air is the same. There is one significant benefit to this however - less energy is lost to the kinetic energy of the air leaving the propeller (which scales with the square of velocity), resulting in significantly more efficient flight. In the limit, the air leaving the drone would be the same speed, resulting in no energy loss to kinetic energy. 
+A slower spinning, bigger propeller can provide the same lift as a smaller, higher speed propeller, given the mass flow rate of air is the same. There is one significant benefit to a bigger propeller - less energy is lost to the kinetic energy of the air leaving the propeller (which scales with the square of velocity), resulting in significantly more efficient flight. In the limit, the air leaving the drone would be the same speed, resulting in no energy loss to kinetic energy. 
 
 This principle underpins the transition of commercial airliners away from turbojet engines to increasingly large, high bypass turbofan engines that move as much air as possible at speeds close to the aircraft speed. 
 
@@ -26,6 +26,8 @@ There are limitations however, with large blades presenting problems. Increasing
 ## 2) Battery Size and chemistry
 
 Most drones are powered by standard chemical batteries. There is a fine tradeoff between battery size and range, with too large or small a battery limiting range. Where possible, the payload size should be minimised, with weight being the determining factor in a drones performance. 
+
+Drone producers will perform studies to best understand the battery size to maximise performance, and this will not be a concern of this study. The same applies to the battery chemistry, with LIPO batteries generally being the go to for these drones due to their high available current outputs. 
 
 
 # ISS AEROSPACE Sensus M Overview
