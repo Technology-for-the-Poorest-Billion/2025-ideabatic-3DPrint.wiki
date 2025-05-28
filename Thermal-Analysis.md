@@ -7,10 +7,9 @@ Drones offer fast delivery, alleviating the constraint on the cool life of the c
 Using a python notebook, a basic simulation using part IB heat transfer content has been implemented with some simplifications. 
 The key assumptions are:
 - neglecting thermal resistance of the 3D printed walls
-- HUSSAIN DESCRIBE THE MODEL FOR THE AIR CHAMBER THERMAL RESISTANCE: The air chamber which was initially modelled as a conductive heat transfer meant that a huge amount of heat was transferred over this. Initial trials using Kitty's model's values suggested that the start of the air gap would be at 2.8 degrees c and the end of it would be at 25.3 degrees c destroying the vaccines within. 
-Th
+- HUSSAIN DESCRIBE THE MODEL FOR THE AIR CHAMBER THERMAL RESISTANCE: The air chamber which was initially modeled as a conductive heat transfer meant that a huge amount of heat was transferred over this. Initial trials using Kitty's model's values suggested that the start of the air gap would be at 2.8 degrees c and the end of it would be at 25.3 degrees c destroying the vaccines within. 
 
-However, this model is inaccurate as although the air is still, it still dominated heat transfer by natural convection, as the air molecules still has room to move around in that space. Thus the model was redone with convection instead and gave much more accurate number of 3.3 to 11 degrees celsius.
+However, this model is inaccurate as although the air is still, it still dominated heat transfer by natural convection, as the air molecules still has room to move around in that space. Thus the model was redone with convection instead and gave much more accurate number of 3.2 to 10.8 degrees celsius. This works well within the boundary of what is required to prevent the vaccines from spoiling. 
 
 
 
@@ -18,4 +17,7 @@ The approach utilises the ohms law analogy, considering the temperature differen
 
 The calculations have been verified against the performance of the current smile system, which gives good agreement on the results. 
 
-Hussain, could you writeup the results of your thermal model, the key takeaways and what dimensions we will opt for. YEP, WILL DO.
+Hussain, could you write up the results of your thermal model, the key takeaways and what dimensions we will opt for. YEP, WILL DO.
+
+As mentioned earlier the values the new thermal model provided us with are vastly different to the previous model. However these were calculated using Kitty's current prototypes measurements, which we do not plan on using as we are going to shrink the model to allow it to become compatible with drones. Her prototype had suggested that the time the device will remain at adequate temperature is approximately 120 hours. 
+When the figures were tweaked to reflect the design choices we had made in regards to the ice packs, the number had dropped to 85 hours, which is still good enough for the work we want to do for the last mile.
