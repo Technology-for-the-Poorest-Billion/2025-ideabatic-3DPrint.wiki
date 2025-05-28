@@ -9,6 +9,8 @@ Our product will retain many of the features that make smile standout;
 
 > Minimising human error when applying vaccines. 
 
+While reducing manufacturing cost and weight, for optional use with drone delivery. 
+
 # Current SMILE cool box performance:
 1) Cool life of 4 days (120 hours)
 
