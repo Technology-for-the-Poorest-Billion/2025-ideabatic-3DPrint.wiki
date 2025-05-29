@@ -48,5 +48,5 @@ For trips that cannot be made by drone, the design will be such that the existin
 
 2) Provide technical documentation on the key considerations for using drones and 3D printing to ensure someone could takeover our work. 
 
-3) Provide a thermal simulation of the cool box to enable future developers to easily explore the impact of changing the dimensions and mass of ice used on product performance.
+3) Provide a thermal simulation of the cool box to allow the drone operator to make decisions regarding the mass of ice used for a journey. Decreasing the ice used will reduce cooling time but will enable further range.
 
