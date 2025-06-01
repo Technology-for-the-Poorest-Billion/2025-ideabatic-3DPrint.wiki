@@ -72,13 +72,21 @@ Discuss issues so far, what will be changed. Any features we may need to omit?
 May speak to Batch.works, a 3D printing specialist to aid in understanding regulations and important considerations of printing at scale.
 
 ## Key considerations for DFM with 3D printing
+The printers have been running all weekend, with a number of lessons learnt.
+Some of these issues can be solved through tuning of the printer settings, and other issues must be solved through re design. 
 ### What went well:
-Parts produced generally to a good standard, with key surfaces sized accordingly. Parts designed to screw together did so, very well!
-### What didn't do so well:
+![3D printed Thread](https://github.com/Technology-for-the-Poorest-Billion/2025-ideabatic-3DPrint/blob/main/Images/IMG_7386.jpg)
+![hole](https://github.com/Technology-for-the-Poorest-Billion/2025-ideabatic-3DPrint/blob/main/Images/IMG_7387.jpg)
+Parts produced generally to a good standard, with key surfaces sized accordingly. Parts designed to screw together did so. It will be important to get good, consistent parts from a variety of different printers.
+### Areas for improvement:
+Generally, part quality suffered at overhangs and slight warping at walls. 
+![Overhang](https://github.com/Technology-for-the-Poorest-Billion/2025-ideabatic-3DPrint/blob/main/Images/IMG_7385.jpg)
+To speed up printing, we didn't use any supports on our parts. There are a few areas where this can be tolerated, but many parts will need re designing to solve this problem, using less aggressive overhangs. If we cannot achieve good results in this manner, we will opt to use support structures to help with the print. 
+The most important areas where this is a problem are at part interfaces, where we are using a simple lap joint and riveting/bolting parts together. It is important a good fit is achieved here, and we have a few ideas for how these parts can be better joined together. 
 
-Generally, the parts printed suffered from poor print quality at overhangs
-Based on the results of prototype, what areas need improvement to ensure they are properly 3D printed? Distinguish between what can be solved in slicer settings, what needs to be changed regarding design. 
-- oliver will write this up.
+This will be a key area of focus for the rest of the week. 
+
+To address the slight warping of the walls, these will be made thicker, but generally a perfect finish is not necessary.
 
 # Personal Development
 
@@ -111,5 +119,7 @@ Learnt to better communicate on technical projects in a short time span, utilisi
 
 ## Iain Lam
 
-
+# Updated Project Plan
+![](https://github.com/Technology-for-the-Poorest-Billion/2025-ideabatic-3DPrint/blob/main/Images/gantt%20chart.png)
+We have been slightly behind on the previous plan, with 3D printing taking longer than expected. We have worked hard over the weekend to ensure we are up to date, and to enable development of the final iteration to happen this week. Missing from the chart is the thermal test, which we hope to do as soon as possible. 
 
