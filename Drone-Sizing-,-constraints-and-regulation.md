@@ -21,7 +21,11 @@ A slower spinning, bigger propeller can provide the same lift as a smaller, high
 
 This principle underpins the transition of commercial airliners away from turbojet engines to increasingly large, high bypass turbofan engines that move as much air as possible at speeds close to the aircraft speed. 
 
-There are limitations however, with large blades presenting problems. Increasing propeller size will also increases drone mass, with longer arms to mount the motors and limitations with their mounting. These big drones also become more difficult to transport, presenting more difficulties, particularly in this application where the drone may need to be transported closer to the final delivery location. As a result, the size of drone propellers are limited.
+Rotor craft can be described by their disk loading, defined:
+
+Disk loading = total weight / rotor area
+
+There are limitations however, with large blades presenting problems. Increasing propeller size will also increases drone mass, with longer arms to mount the motors and limitations with their mounting. These big drones also become more difficult to transport, presenting more difficulties, particularly in this application where the drone may need to be transported closer to the final delivery location. As a result, the size of drone propellers are limited. We will consider drones up to the size where they can still be easily transported by vehicle. 
 
 ## 2) Battery Size and chemistry
 
