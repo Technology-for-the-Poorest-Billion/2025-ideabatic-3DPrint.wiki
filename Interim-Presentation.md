@@ -76,48 +76,19 @@ Worked to 3D print model and address any issues of 3D printing as they presented
 Learnt to better communicate on technical projects in a short time span, utilising GIT and whatsapp for effective communication and progress tracking.
 
 ## Hussain Khan
-Technical Skills
-Advanced Python Proficiency
+## **Technical Skills**
+- **Advanced Python Proficiency**
+  - Mastered functions, loops, and array manipulation
+  - Implemented physical equations (conduction/convection)
+- **Model Validation**
+  - Debugged thermal models
+  - Verified output realism
 
-Mastered functions, loops, and array manipulation for thermal modeling.
-
-Implemented physical equations (conduction/convection) into a working simulation.
-
-Utilized NumPy for data processing and Matplotlib for visual outputs (e.g., temperature plots).
-
-Model Validation
-
-Debugged thermal models by cross-checking outputs against physical intuition.
-
-Non-Technical Skills
-Problem-Solving
-
-Resolved unexpected outputs (e.g., unrealistic temperature spikes) through systematic troubleshooting.
-
-Communication & Collaboration
-
-Worked closely with CAD/prototyping teams to ensure model alignment with physical designs.
-
-Explained technical issues clearly to non-modeling team members.
-
-Adaptability
-
-Integrated feedback from Oliver/Ian to refine code structure.
-
-Next Steps
-Model Expansion
-
-Evaluate insulation materials’ impact on cooling time.
-
-Simulate performance for varying ice masses and drone payload limits.
-
-Visual Tools
-
-Generate contour plots and time-vs-temperature graphs for decision-making.
-
-Knowledge Sharing
-
-Build a library of model outputs to guide future design iterations.
+## **Non-Technical Skills**
+* Problem-Solving
+  * Resolved unexpected outputs
+* Communication
+  * Explained technical problems clearly
 
 
 
