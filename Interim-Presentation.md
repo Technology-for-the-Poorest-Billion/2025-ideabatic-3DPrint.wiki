@@ -32,17 +32,31 @@ Considering our basic thermal model, the reduced need for cooling due to faster 
 It is worth noting that the operator can use less ice if further range is required.  
 
 ## Python Thermal Simulation
-A thermal simulation has been developed in python to best understand the performance of the cooler, and make informed decisions regarding the amount of ice and thickness of insulation used. 
+# **Project Progress: Python Thermal Simulation**  
+*Contributor: Hussain Khan*
 
-A thermal simulation has been developed in Python to help us understand and optimise the cooling performance of our vaccine container. This model informs decisions about the required amount of ice and the thickness of insulation for different operating conditions.
+## **Objective**  
+Developed a Python-based thermal model to:  
+- Predict cooling performance of the vaccine container  
+- Optimize ice mass and insulation thickness  
+- Ensure vaccines remain within safe temperature ranges (2°C to 8°C)  
 
-Thermal modelling is a crucial part of this project because vaccines must be maintained within a specific temperature range to remain effective. A failure to do so renders them unusable and potentially dangerous.
+## **Key Developments**  
 
-Initially, the model I was given showed the air gap (where the vaccines are stored) reaching temperatures between 2.7°C and 25.8°C, which would imply complete failure of the cooling system. After inspecting the code, I discovered the issue: the air gap was incorrectly modelled as losing heat via conduction through still air. In reality, convection is the dominant mode of heat transfer in this section. Once this was corrected, the predicted air gap temperature stabilised around 11°C, which was far more realistic.
+### **1. Model Correction**  
+- **Initial Issue:**  
+  - Original model predicted air gap temperatures of **25.8°C** (would destroy vaccines)  
+  - Root cause: Incorrectly assumed **conductive** heat transfer in still air  
+- **Solution:**  
+  - Updated to account for **convective** heat transfer (dominant in air gaps)  
+  - Resulted in stable **11°C** prediction (realistic for our design)  
 
-This updated model was based on the dimensions and mass of the ice pack used in our initial design. However, as we began developing a smaller prototype, it became necessary to make the ice pack variable in size. I rewrote the model to take ice mass as a function of radius and length, rather than a fixed value. This change allows us to simulate how long the cooling effect will last based on different container and insulation sizes.
-
-The model can now determine when additional insulation or ice mass yields diminishing returns, helping us design a system that is both efficient and drone-compatible.
+### **2. Design Adaptation**  
+- Refactored model to accept **variable ice pack dimensions**:  
+  ```python
+  def calculate_ice_mass(radius, length):
+      # Returns ice mass in grams based on geometry
+     
 
 
 ![Diminishing returns graph](https://github.com/Technology-for-the-Poorest-Billion/2025-ideabatic-3DPrint/blob/main/Images/Diminishing%20returns%20case.png?raw=true)
