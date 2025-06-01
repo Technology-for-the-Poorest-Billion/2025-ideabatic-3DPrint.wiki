@@ -4,6 +4,7 @@ At this stage (01/06/2025), we have developed an initial prototype of a smaller,
 Using our own thermal simulation, we have sized the cooler with consideration of cool life, weight and size; all in the context of being used as a payload for a selected drone. 
 The last week, we have developed the CAD model and have 3D printed the initial design. We are currently reviewing this design, and throughout the next week, we will be updating and refining it based on the lessons learnt. We will document this extensively to ensure all design for manufacture decisions are explained. Experimentation of the cool life will also be performed, to verify our thermal simulations.
 We will also be speaking to ISS aerospace, a British drone manufacturer who have a suitable drone platform and may be a suitable partner for Ideabatic in the long run. 
+Throughout, we have logged our work and findings within the wiki section of GIThub, ensuring our decisions are fully explained.
 
 ## Drone suitability review
 One of the key aims of this project is to provide a cooler that can be delivered by drone. We have completed market research on this area to explore different drone options, and the key considerations one should make when selecting a suitable drone platform. This has been compiled and put into a separate wiki, but a brief overview is provided here: 
