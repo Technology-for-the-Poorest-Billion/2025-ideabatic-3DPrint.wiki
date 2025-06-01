@@ -6,9 +6,19 @@ The last week, we have developed the CAD model and have 3D printed the initial d
 We will also be speaking to ISS aerospace, a British drone manufacturer who have a suitable drone platform and may be a suitable partner for Ideabatic in the long run. 
 
 ## Drone suitability review
-Spoken to ISS aerospace to get technical data regarding payload sizing, regulation discussion 
-Discuss key takeaways from discussion
-- oliver will write this 
+One of the key aims of this project is to provide a cooler that can be delivered by drone. We have completed market research on this area to explore different drone options, and the key considerations one should make when selecting a suitable drone platform. This has been compiled and put into a separate wiki, but a brief overview is provided here: 
+
+Disk loading = Total Weight / Rotor disk area 
+
+Low disk loading - large rotors spread weight over more air, resulting in more efficient flight. 
+
+Key aim to minimise disk loading; 
+- rotor size limited by transport considerations
+- minimise the payload weight
+
+As the drone will need to be transported, we are limited by the rotor area. 
+
+Our approach has been to 
 
 ## Python Thermal Simulation
 A thermal simulation has been developed in python to best understand the performance of the cooler, and make informed decisions regarding the amount of ice and thickness of insulation used. 
