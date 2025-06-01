@@ -44,7 +44,7 @@ This updated model was based on the dimensions and mass of the ice pack used in 
 The model can now determine when additional insulation or ice mass yields diminishing returns, helping us design a system that is both efficient and drone-compatible.
 
 
-
+![Diminishing returns graph](https://github.com/Technology-for-the-Poorest-Billion/2025-ideabatic-3DPrint/blob/main/Images/Diminishing%20returns%20case.png?raw=true)
 
 Initially the thermal model contained a massive
 
