@@ -13,22 +13,15 @@ Discuss key takeaways from discussion
 ## Python Thermal Simulation
 A thermal simulation has been developed in python to best understand the performance of the cooler, and make informed decisions regarding the amount of ice and thickness of insulation used. 
 
-Why is having a thermal model important?
+A thermal simulation has been developed in Python to help us understand and optimise the cooling performance of our vaccine container. This model informs decisions about the required amount of ice and the thickness of insulation for different operating conditions.
 
-The vaccines which are being transported need to be kept within a specific temperature range otherwise will spoil and become ineffective.
+Thermal modelling is a crucial part of this project because vaccines must be maintained within a specific temperature range to remain effective. A failure to do so renders them unusable and potentially dangerous.
 
-The first thermal model I was given to work on suggested the air gap in which the vaccines are kept has a temperature range across it from from 2.7 degrees to 25.8 degrees. This would imply that the vaccines were unless upon delivery.
+Initially, the model I was given showed the air gap (where the vaccines are stored) reaching temperatures between 2.7°C and 25.8°C, which would imply complete failure of the cooling system. After inspecting the code, I discovered the issue: the air gap was incorrectly modelled as losing heat via conduction through still air. In reality, convection is the dominant mode of heat transfer in this section. Once this was corrected, the predicted air gap temperature stabilised around 11°C, which was far more realistic.
 
-This was caused by a line in the code which indicated that the air gap in which the vaccines ware kept loses heat via conduction as the air is still. However this is incorrect and the method of heat transfer in that air gap is via convection, and once that was factored in, the figures looked a lot more realistic, suggesting the outer diameter had a temperature of approximately 11 degrees, which is much more realistic. 
+This updated model was based on the dimensions and mass of the ice pack used in our initial design. However, as we began developing a smaller prototype, it became necessary to make the ice pack variable in size. I rewrote the model to take ice mass as a function of radius and length, rather than a fixed value. This change allows us to simulate how long the cooling effect will last based on different container and insulation sizes.
 
-This was using Kittys current model of ice.
-
-However as we had planned on shrinking our model and we have a fixed ice bottle we wish to use, the results for our model size was similar, the difference was how long the total amount of time the ice pack would stay cool for.
-
-Now the next step I had done was, since drones will be used at some stage, and the sizes of the drone can increase, flight time will increase, payload size can increase, I had redone the model using the mass of ice not as a fixed number but a function of radius and length, which spits out when the function has reached a point of diminishing  returns based on the thickness of the internal and outer insulation. This means that this model can hopefully be used for used to come.
-
-This was for the 
-
+The model can now determine when additional insulation or ice mass yields diminishing returns, helping us design a system that is both efficient and drone-compatible.
 
 
 
@@ -62,6 +55,34 @@ Worked to 3D print model and address any issues of 3D printing as they presented
 Learnt to better communicate on technical projects in a short time span, utilising GIT and whatsapp for effective communication and progress tracking.
 
 ## Hussain Kahn
+Technical Skills:
+Strengthened my Python skills, especially around functions, loops, and array manipulation.
+
+Learned to implement physical equations involving conduction and convection into a working simulation.
+
+Gained experience using NumPy and Matplotlib to process data and create visual outputs.
+
+Learned how to debug thermal models and verify the realism of outputs by comparing to physical intuition.
+
+Non-Technical Skills:
+Improved my problem-solving and troubleshooting abilities, especially when resolving unexpected outputs.
+
+Developed communication skills through working closely with my team and explaining technical problems clearly.
+
+Practised collaboration and adaptability, ensuring my part integrates well with other aspects of the project like CAD and prototyping.
+
+Next Steps
+Use the model to evaluate different insulation materials and their effect on cooling time.
+
+Simulate performance for various ice masses and payload limits based on drone size and range.
+
+Generate a library of model outputs to inform future design choices or extensions of this project.
+
+Add more refined visual outputs (e.g. contour plots, time vs. temperature graphs) to aid decision-making.
+
+
+
+
 
 ## Iain Lam
 
