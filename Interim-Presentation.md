@@ -20,10 +20,15 @@ We have reviewed the market for drones that will be small enough for transport b
 
 ISS aerospace offers a range of drone platforms. We believe their sensus M4 will be a good choice, considering its size and payload capabilities. 
 Its specs are as follows:
+> Max Flight time (No Payload): 45 minutes
 
-Considering our basic thermal model, the reduced need for cooling due to faster delivery, we concluded using a 1 litre bottle with 1kg of ice was the best middle ground in terms of range and cool life. 
-If needed, the mass of ice can be reduced to extend range. 
+> Max Flight time (5kg Payload): 25 minutes
 
+> Range: 67.5km
+
+Considering our basic thermal model, the reduced need for cooling due to faster delivery, we concluded using a 1 litre bottle with 1kg of ice was the best middle ground in terms of range and cool life, close to two days. We expect a flight time of approximately 35 - 40 minutes, which should enable a delivery distance of around 30km. We are meeting with ISS Aerospace later this week to discuss further the use of this drone, and understand any regulatory hurdles we may face. 
+
+It is worth noting that the operator can use less ice if further range is required.  
 
 ## Python Thermal Simulation
 A thermal simulation has been developed in python to best understand the performance of the cooler, and make informed decisions regarding the amount of ice and thickness of insulation used. 
