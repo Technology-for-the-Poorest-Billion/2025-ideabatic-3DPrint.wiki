@@ -75,31 +75,50 @@ Worked to 3D print model and address any issues of 3D printing as they presented
 
 Learnt to better communicate on technical projects in a short time span, utilising GIT and whatsapp for effective communication and progress tracking.
 
-## Hussain Kahn
-Technical Skills:
-Strengthened my Python skills, especially around functions, loops, and array manipulation.
+## Hussain Khan
+Technical Skills
+Advanced Python Proficiency
 
-Learned to implement physical equations involving conduction and convection into a working simulation.
+Mastered functions, loops, and array manipulation for thermal modeling.
 
-Gained experience using NumPy and Matplotlib to process data and create visual outputs.
+Implemented physical equations (conduction/convection) into a working simulation.
 
-Learned how to debug thermal models and verify the realism of outputs by comparing to physical intuition.
+Utilized NumPy for data processing and Matplotlib for visual outputs (e.g., temperature plots).
 
-Non-Technical Skills:
-Improved my problem-solving and troubleshooting abilities, especially when resolving unexpected outputs.
+Model Validation
 
-Developed communication skills through working closely with my team and explaining technical problems clearly.
+Debugged thermal models by cross-checking outputs against physical intuition.
 
-Practised collaboration and adaptability, ensuring my part integrates well with other aspects of the project like CAD and prototyping.
+Non-Technical Skills
+Problem-Solving
+
+Resolved unexpected outputs (e.g., unrealistic temperature spikes) through systematic troubleshooting.
+
+Communication & Collaboration
+
+Worked closely with CAD/prototyping teams to ensure model alignment with physical designs.
+
+Explained technical issues clearly to non-modeling team members.
+
+Adaptability
+
+Integrated feedback from Oliver/Ian to refine code structure.
 
 Next Steps
-Use the model to evaluate different insulation materials and their effect on cooling time.
+Model Expansion
 
-Simulate performance for various ice masses and payload limits based on drone size and range.
+Evaluate insulation materials’ impact on cooling time.
 
-Generate a library of model outputs to inform future design choices or extensions of this project.
+Simulate performance for varying ice masses and drone payload limits.
 
-Add more refined visual outputs (e.g. contour plots, time vs. temperature graphs) to aid decision-making.
+Visual Tools
+
+Generate contour plots and time-vs-temperature graphs for decision-making.
+
+Knowledge Sharing
+
+Build a library of model outputs to guide future design iterations.
+
 
 
 
