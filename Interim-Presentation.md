@@ -12,13 +12,18 @@ Disk loading = Total Weight / Rotor disk area
 
 Low disk loading - large rotors spread weight over more air, resulting in more efficient flight. 
 
-Key aim to minimise disk loading; 
-- rotor size limited by transport considerations
-- minimise the payload weight
+To maximise flight time, disk loading should be minimised; 
+- rotor size limited by transport considerations.
+- minimise the payload weight.
 
-As the drone will need to be transported, we are limited by the rotor area. 
+We have reviewed the market for drones that will be small enough for transport by car/ truck, before exploring the impact different weights have on range. 
 
-Our approach has been to 
+ISS aerospace offers a range of drone platforms. We believe their sensus M4 will be a good choice, considering its size and payload capabilities. 
+Its specs are as follows:
+
+Considering our basic thermal model, the reduced need for cooling due to faster delivery, we concluded using a 1 litre bottle with 1kg of ice was the best middle ground in terms of range and cool life. 
+If needed, the mass of ice can be reduced to extend range. 
+
 
 ## Python Thermal Simulation
 A thermal simulation has been developed in python to best understand the performance of the cooler, and make informed decisions regarding the amount of ice and thickness of insulation used. 
