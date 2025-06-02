@@ -44,9 +44,9 @@ It is worth noting that the operator can use less ice if further range is requir
 
 ## **Objective**  
 Developed a Python-based thermal model to:  
-- Predict cooling performance of the vaccine container  
-- Optimize ice mass and insulation thickness  
-- Ensure vaccines remain within safe temperature ranges (2°C to 8°C)  
+- Predict cooling performance of the vaccine container   
+- Ensure vaccines remain within safe temperature ranges (2°C to 8°C)
+- Optimize ice mass and insulation thickness   
 
 ## **Key Developments**  
 
