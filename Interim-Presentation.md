@@ -158,7 +158,7 @@ Learnt to better communicate on technical projects in a short time span, utilisi
 ## Hussain Khan
 ## **Technical Skills**
 - **Advanced Python Proficiency**
-  - Mastered functions, loops, and array manipulation
+  - Developed better functions, loops, and array manipulation
   - Implemented physical equations (conduction/convection)
 - **Model Validation**
   - Debugged thermal models
