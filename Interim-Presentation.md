@@ -59,7 +59,33 @@ Developed a Python-based thermal model to:
   ```python
   def calculate_ice_mass(radius, length):
       # Returns ice mass in grams based on geometry
-     
+
+## **Simulation Capabilities**  
+- **Enabled simulations for:**  
+  - Different container sizes  
+  - Various insulation thicknesses  
+
+## **Performance Optimization**  
+- **Identified diminishing returns for:**  
+  - Ice mass vs. cooling duration  
+  - Insulation thickness vs. weight  
+- **Key Outcome:**  
+  - Provides drone-compatible design guidelines  
+
+## **Impact**  
+- **Thermal Safety Validation:**  
+  - Prevents vaccine spoilage by verifying safe temperature maintenance  
+- **Design Scalability:**  
+  - Serves as baseline for future designs (adaptable for larger payloads)  
+
+## **Visualization**  
+![Temperature Simulation Output](/images/thermal_model_results.png)  
+*Example: Predicted air gap temperature over time*  
+
+## **Code Reference**  
+[View thermal_model.py](/scripts/thermal_model.py)  
+
+
 
 
 ![Diminishing returns graph](https://github.com/Technology-for-the-Poorest-Billion/2025-ideabatic-3DPrint/blob/main/Images/Diminishing%20returns%20case.png?raw=true)
