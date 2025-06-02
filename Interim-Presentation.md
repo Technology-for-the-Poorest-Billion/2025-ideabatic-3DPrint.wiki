@@ -115,12 +115,12 @@ Developed a Python-based thermal model to:
     - Short-range field deliveries  
 
 ### **Long-Term Vision**  
-*"While our simulation provides essential theoretical grounding, real-world deployment across diverse environments will require adaptive learning. This experimental phase bridges our Python model with the complexities of:*
+*While our simulation provides essential theoretical grounding, real-world deployment across diverse environments will require adaptive learning. This experimental phase bridges our Python model with the complexities of:*
 - *Tropical vs. arid climates*  
 - *Urban vs. rural transport conditions*  
 - *Varying drone payload configurations*  
 
-*Current work establishes the framework for this vital feedback loop."*
+*Current work establishes the framework for this vital feedback loop.*
 
 
 
