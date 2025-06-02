@@ -1,9 +1,11 @@
 # Current Progress
 At this stage (01/06/2025), we have developed an initial prototype of a smaller, 3D printed vaccine cooler. 
 
+![](https://github.com/Technology-for-the-Poorest-Billion/2025-ideabatic-3DPrint/blob/main/Images/Comparison%201.jpg)
+
 Using our own thermal simulation, we have sized the cooler with consideration of cool life, weight and size; all in the context of being used as a payload for a selected drone. 
 
-The last week, we have developed the CAD model and have 3D printed the initial design. We are currently reviewing this design, and throughout the next week, we will be updating and refining it based on the lessons learnt. We will document this extensively to ensure all design for manufacture decisions are explained. Experimentation of the cool life will also be performed, to verify our thermal simulations.
+The last week, we have developed the CAD model and have 3D printed the initial design. We are currently reviewing this design, and throughout the next week, we will be updating and refining it based on the key takeaways. Experimentation of the cool life will also be performed, to verify our thermal simulations.
 
 We will also be speaking to ISS aerospace, a British drone manufacturer who have a suitable drone platform and may be a suitable partner for Ideabatic in the long run.
  
@@ -29,6 +31,8 @@ Its specs are as follows:
 > Max Flight time (5kg Payload): 25 minutes
 
 > Range: 67.5km
+
+![](https://www.unmannedsystemstechnology.com/wp-content/uploads/2023/03/M4-P-1024x558.jpg)
 
 Considering our basic thermal model, the reduced need for cooling due to faster delivery, we concluded using a 1 litre bottle with 1kg of ice was the best middle ground in terms of range and cool life, close to two days. We expect a flight time of approximately 35 - 40 minutes, which should enable a delivery distance of around 30km. We are meeting with ISS Aerospace later this week to discuss further the use of this drone, and understand any regulatory hurdles we may face. 
 
@@ -126,8 +130,7 @@ Developed a Python-based thermal model to:
 
 
 ## Initial CAD design
-Discuss issues so far, what will be changed. Any features we may need to omit? 
-May speak to Batch.works, a 3D printing specialist to aid in understanding regulations and important considerations of printing at scale.
+
 
 ## Key considerations for DFM with 3D printing
 The printers have been running all weekend, with a number of lessons learnt.
@@ -144,12 +147,11 @@ The most important areas where this is a problem are at part interfaces, where w
 
 This will be a key area of focus for the rest of the week. 
 
-To address the slight warping of the walls, these will be made thicker, but generally a perfect finish is not necessary.
 
 # Personal Development
 
 ## Oliver Griffiths 
-Worked between Iain and Hussain on both CAD and thermal model, offering advice where necessary. 
+Worked between Iain and Hussain on both CAD and thermal model, filling a range of roles. 
 Reached out to ISS aerospace and developed technical requirements of drone, guiding overall direction of current development. 
 Worked to 3D print model and address any issues of 3D printing as they presented themselves, as well as evaluating the current prototype. 
 
@@ -179,5 +181,7 @@ Learnt to better communicate on technical projects in a short time span, utilisi
 
 # Updated Project Plan
 ![](https://github.com/Technology-for-the-Poorest-Billion/2025-ideabatic-3DPrint/blob/main/Images/gantt%20chart.png)
-We have been slightly behind on the previous plan, with 3D printing taking longer than expected. We have worked hard over the weekend to ensure we are up to date, and to enable development of the final iteration to happen this week. Missing from the chart is the thermal test, which we hope to do as soon as possible. 
+We have been slightly behind on the previous plan, with 3D printing taking longer than expected. We have worked hard over the weekend to ensure we are up to date, and to enable development of the final iteration to go ahead this week.
+
+Tomorrow, We will be filling the prototype with foam and performing the thermal test overnight to validate our thermal model. The hole for the bottle is slightly too small, so it will require an inventive approach to fill it with ice.
 
