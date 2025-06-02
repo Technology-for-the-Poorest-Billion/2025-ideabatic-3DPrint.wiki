@@ -90,10 +90,35 @@ Developed a Python-based thermal model to:
 
 ![Diminishing returns graph](https://github.com/Technology-for-the-Poorest-Billion/2025-ideabatic-3DPrint/blob/main/Images/Diminishing%20returns%20case.png?raw=true)
 
-Initially the thermal model contained a massive
+## **Next Steps: Experimental Validation**  
 
-SHOW RESULTS OF WORK, PLOT OF INSULATION THICKNESS, APPROXIMATE MASS. 
-Discuss issues of potential temp drop in vaccine chamber
+### **Phase 1: Real-World Testing**  
+- **Instrumented Prototype Testing**  
+  - Deploy thermometers to track:  
+    - Cooling duration (ice pack performance)  
+    - Vaccine compartment temperature stability  
+- **Model Calibration**  
+  - Modify Python code based on experimental data  
+  - Identify discrepancies between simulation and reality  
+
+### **Phase 2: Iterative Development**  
+- **Field-Informed Updates**  
+  - Adjust convection parameters for different climate conditions  
+  - Validate insulation performance under humidity/wind  
+- **Practical Benchmarking**  
+  - Compare simulation results against:  
+    - Laboratory-controlled tests  
+    - Short-range field deliveries  
+
+### **Long-Term Vision**  
+*"While our simulation provides essential theoretical grounding, real-world deployment across diverse environments will require adaptive learning. This experimental phase bridges our Python model with the complexities of:*
+- *Tropical vs. arid climates*  
+- *Urban vs. rural transport conditions*  
+- *Varying drone payload configurations*  
+
+*Current work establishes the framework for this vital feedback loop."*
+
+
 
 
 ## Initial CAD design
