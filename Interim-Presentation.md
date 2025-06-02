@@ -78,12 +78,16 @@ Developed a Python-based thermal model to:
 - **Design Scalability:**  
   - Serves as baseline for future designs (adaptable for larger payloads)  
 
-## **Visualization**  
+
+<!-- ## **Visualization**  
 ![Temperature Simulation Output](/images/thermal_model_results.png)  
 *Example: Predicted air gap temperature over time*  
 
 ## **Code Reference**  
-[View thermal_model.py](/scripts/thermal_model.py)  
+[View thermal_model.py](/scripts/thermal_model.py)   -->
+
+
+
 
 
 
