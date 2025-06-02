@@ -34,7 +34,7 @@ Its specs are as follows:
 
 ![](https://www.unmannedsystemstechnology.com/wp-content/uploads/2023/03/M4-P-1024x558.jpg)
 
-Considering our basic thermal model, the reduced need for cooling due to faster delivery, we concluded using a 1 litre bottle with 1kg of ice was the best middle ground in terms of range and cool life, close to two days. We expect a flight time of approximately 35 - 40 minutes, which should enable a delivery distance of around 30km. We are meeting with ISS Aerospace later this week to discuss further the use of this drone, and understand any regulatory hurdles we may face. 
+Considering our basic thermal model and the reduced need for cooling due to faster delivery, we concluded using a 1 litre bottle with 1kg of ice was the best middle ground in terms of range and cool life, close to two days. We expect a flight time of approximately 35 - 40 minutes, which should enable a delivery distance of around 30km. We are meeting with ISS Aerospace later this week to discuss further the use of this drone, and understand any regulatory hurdles we may face. 
 
 It is worth noting that the operator can use less ice if further range is required.  
 
@@ -184,4 +184,14 @@ Learnt to better communicate on technical projects in a short time span, utilisi
 We have been slightly behind on the previous plan, with 3D printing taking longer than expected. We have worked hard over the weekend to ensure we are up to date, and to enable development of the final iteration to go ahead this week.
 
 Tomorrow, We will be filling the prototype with foam and performing the thermal test overnight to validate our thermal model. The hole for the bottle is slightly too small, so it will require an inventive approach to fill it with ice.
+
+Towards the end of the week, when all thermal tests have been complete, we will perform a drop test to understand any weaknesses in the design. This will be used to inform the design of soft flexible parts made from TPU designed to protect from knocks and bumps.
+
+The key CAD features to be developed:
+- Key mating components to be redesigned to be printed in one piece. Ensures good, consistent fit. 
+- Wall thickness and other weight saving measures to be made. Will need to fill with foam first to evaluate effect on printed parts, as well as reducing number of rivets where possible.
+- Re design shell mounting method, and develop TPU (flexible material) parts to ensure rivets do not crack printed parts. These parts will also offer drop protection. 
+- Add additional strengthening brackets to improve mating between two halves of the shell. 
+- Re-design carousel to reduce weight.
+- Add mounting points to allow the cooler to be worn as a sling, or to be attached to a drone.
 
