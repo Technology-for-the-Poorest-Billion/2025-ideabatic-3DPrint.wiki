@@ -36,7 +36,7 @@ It is worth noting that the operator can use less ice if further range is requir
 
 ## Python Thermal Simulation
 # **Project Progress: Python Thermal Simulation**  
-*Contributor: Hussain Khan*
+*Contributor: Hussain Khan* and Oliver Griffiths
 
 ## **Objective**  
 Developed a Python-based thermal model to:  
