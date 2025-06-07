@@ -9,6 +9,8 @@ Drone technology has developed rapidly in recent years, with cost falling and ra
 
 A brief overview of the key factors affecting flight time and range will be discussed, to provide a basic introduction to those with little knowledge of the area. Then, multiple potential drones will be explored.
 
+A meeting with ISS Aerospace, a UK based drone manufacturer, was organised. They were kind enough to share technical details on a range of their aircraft, as well as provide insight to regulation and operating the drones in remote areas. This interview has been summarised and the next steps outlined.
+
 For context, Oliver Griffiths has experience as a hobbyist drone builder, and has worked in industry developing a drone platform for remote, offshore applications.
 
 # Drone Design Overview
@@ -64,21 +66,27 @@ They offer a range of platforms, with the Sensus M4 appearing as the best choice
 
 > Range: 67.5km
 
-SHOW GRAPHIC OF RANGE WITH PAYLOAD SIZE 
+# ISS Aerospace Interview
 
-QUESTIONS TO ASK ISS
+Oliver arranged to meet with ISS aerospace and interview one of their engineers. The interview spanned multiple topics, from range and in depth drone specification, to regulation and the experiences they have had when operating in remote areas. 
 
-Initial statement: SMILE is a vaccine cooling product developed by Kitty and has been field tested in many remote locations, proving incredibly valuable to these communities. However, these journeys are made on foot and can be difficult and long, as well as the cooler being very expensive. Our work now seeks to develop a 3D printed version, that can be delivered by drone. This involves downsizing the ice box, and considering the requirements of 3D printing and drone usage in our design. We are seeking to downsize the cooler as much as possible, while retaining significant cooling life of around 2 days.
+To summarise the technical aspects, they believed a flight time with a 2.2kg payload of 35 minutes (range of 60km) was feasible when using standard chemical batteries. There also suggested the possibility of using a hydrogen fuel cell, with flight time moving closer to an hour (range above 100km). They felt their Sensus M aircraft, as we hypothesised, would be the ideal fit for this purpose. 
+When questioned about any key considerations for the payload and how it is mounted, they stated that this is fairly lenient, and a diameter of 35cm is acceptable. The payload is best mounted under the drone, and the landing legs can easily be extended/reconfigured if required. The use of straps was also said to be sensible and a secure, simple method for quickly attaching and removing the vaccine cooler.
 
-Onto the key discussion regarding range. Distance to these remote villages varies massively. We want to maximise range where reasonable, having majority of the journey completed by car. The drone will then be deployed, carrying the vaccines to their final location. 
+With the technical feasibility aspects out of the way, we moved onto a discussion regarding regulation and operating the drone.
+Whilst regulation can vary massively and contain many grey areas in these remote locations, ISS felt that the biggest regulatory hurdles would be due to the long range nature of this operation, referred to as "BVLOS" (Beyond Visual Line of Sight). Many regulations require the drone to be operated within visual line of sight, with BVLOS regulations more stringent. However, ISS have received clearance to operate BVLOS in remote areas before, and they felt it would not be unreasonable to get special clearance for these missions. 
 
-The Sensus M4 seems like the most reasonable choice, delivering good performance at lower cost compared to the M8. 
+For operating the drone, their drones come equipped standard with basic route planning, where the drone is taken to a particular height, follows a set of GPS coordinates before being able to land at a specific GPS location with 1 - 2 meter accuracy. They believe this would be sufficient for areas that do not have significant elevation change, but may struggle in mountainous regions. When operating in these mountainous regions, there is also the increased possibility of losing radio signal, but there are methods to mitigate this and we were assured this has been done before. Any pilot overseeing the flight would likely have to complete several training courses, dependent on the region, as well as likely needing insurance.
 
-We would like to understand more of the technical information to supplement our design work, as well as any mounting arrangements. 
+Overall, they were confident that the nature of the operation was possible to be made by drone, with careful consideration on a case by case basis. It is important for any future consideration that the drones can be safely operated in the typical regions these vaccines need to be delivered, and this could be explored with future collaboration with ISS aerospace.
 
-Currently the payload is projected to be close to 2kg. What performance can be expected here? There is scope to potentially reduce the ice pack further to 1kg. What is the change in range in this case?
+With regards to landing, they would have to ensure that the drone is properly disarmed as the vaccine cooler is removed otherwise this could be unsafe. As well, they stressed the importance of an easy to use, intuitive connection system. There should also be available a suitable landing pad, consisting of level, firm and smooth ground. If this is not available, the risk of attempting a landing is likely too high, with risk of the drone toppling over, damaging propellers, etc. This is not ideal, as it would likely require a team to be sent out to recover the drone. They also suggested it would be useful to have communication with someone on the ground, who can update the observing pilot in landing and take off. 
 
-We would also appreciate information regarding the operation of the drone, the landing requirements and any other safety concerns. I am aware ISS has operated in similar regions, and any advice on regulations would also be greatly appreciated. 
+Finally, they revealed the cost a complete drone system to this specification would cost. This includes the drone, a couple batteries, a charger, radio handset and ground station. This base system would cost approximately £30 000, and a more comprehensive sensor and controller package would increase this price. 
+
+For future consideration of using drones for vaccine delivery, it is important to understand the regulatory landscape of different regions where SMILE is currently operating, to get a sense of any hurdles and if special clearance can be granted. Finding suitable pilots should not be an issue, as standardised training and licenses are easily acquired. 
+
+The total cost of operation should be evaluated and compared to current delivery methods by foot and motorbike. I believe with sufficient use and local government backing, that the cost of using drones will become competitive with current delivery methods, especially when using our newly designed, 3D printed vaccine cooler.
 
 
- 
+  
