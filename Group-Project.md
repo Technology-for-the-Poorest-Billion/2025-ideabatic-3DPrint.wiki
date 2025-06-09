@@ -1,7 +1,7 @@
 Oliver's Section:
 
 
-Reflective Discussion: Alignment with Sustainable Development Goals and UNICEF Principles for Digital Development
+**Reflective Discussion: Alignment with Sustainable Development Goals and UNICEF Principles for Digital Development**
 Our "Technology for the Poorest Billion" project, through the "Smile" vaccine cooler and its drone delivery system, directly addresses critical humanitarian challenges. Our work strongly aligns with Sustainable Development Goals (SDGs) and key UNICEF Principles for Digital Development, reflecting a commitment to impactful, responsible innovation.
 
 At its core, our project aligns with SDG 3: Good Health and Well-being. By reliably maintaining vaccines within the crucial 2 
